@@ -1,0 +1,34 @@
+{
+  "info": {
+    "_postman_id": "c1527a0f-7b48-44ad-a84a-645a79b7b12c",
+    "name": "FLUTTER BEG",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "33220534"
+  },
+  "item": [
+    {
+      "name": "Flutter  Api task",
+      "item": [
+        {
+          "name": "get products",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://fakestoreapi.com/products",
+              "protocol": "https",
+              "host": [
+                "fakestoreapi",
+                "com"
+              ],
+              "path": [
+                "products"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
